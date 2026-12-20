@@ -1,0 +1,48 @@
+{
+  "Version": "1.0.0",
+  "ModID": "natoncy_shared_mod_worldmap",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "Expanded World Map",
+    "Chinese": "扩展世界地图",
+    "French": "Carte du monde étendue",
+    "German": "Erweiterte Weltkarte",
+    "Italian": "Mappa del mondo ampliata",
+    "Japanese": "拡張ワールドマップ",
+    "Korean": "확장된 세계 지도",
+    "Polish": "Rozszerzona mapa świata",
+    "Russian": "Расширенная карта мира",
+    "Spanish": "Mapa del mundo ampliado",
+    "Taiwanese": "擴展世界地圖"
+  },
+  "Description": {
+    "English": "Expands the world map camera control for added space for more mod sessions and adds additional terrain like the Kingsgrove continent.",
+    "Chinese": "扩展世界地图的镜头控制范围，为更多模组会话腾出空间，并添加额外的地形，例如 Kingsgrove 大陆。",
+    "French": "Étend le contrôle de la caméra de la carte du monde pour faire de la place à davantage de sessions de mods et ajoute du relief supplémentaire, comme le continent de Kingsgrove.",
+    "German": "Erweitert die Kamerasteuerung der Weltkarte, um Platz für weitere Mod-Sessions zu schaffen, und fügt zusätzliches Terrain wie den Kontinent von Kingsgrove hinzu.",
+    "Italian": "Amplia il controllo della telecamera della mappa del mondo per fare spazio a più sessioni delle mod e aggiunge terreno extra, come il continente di Kingsgrove.",
+    "Japanese": "ワールドマップのカメラ操作範囲を広げて、追加のMODセッションのためのスペースを確保し、Kingsgrove大陸などの地形を追加します。",
+    "Korean": "더 많은 모드 세션을 위한 공간이 생기도록 세계 지도의 카메라 조작 범위를 넓히고, Kingsgrove 대륙 같은 추가 지형을 더합니다.",
+    "Polish": "Rozszerza sterowanie kamerą mapy świata, aby zrobić miejsce na więcej sesji z modów, i dodaje dodatkowy teren, taki jak kontynent Kingsgrove.",
+    "Russian": "Расширяет управление камерой на карте мира, чтобы освободить место для новых сессий из модов, и добавляет дополнительный ландшафт, например континент Kingsgrove.",
+    "Spanish": "Amplía el control de la cámara del mapa del mundo para dejar espacio a más sesiones de mods y añade terreno adicional, como el continente de Kingsgrove.",
+    "Taiwanese": "擴展世界地圖的鏡頭控制範圍，為更多模組會話騰出空間，並新增額外的地形，例如 Kingsgrove 大陸。"
+  },
+  "LoadAfterIds": [
+    "new_horizons_session",
+    "KreitaniTaludas_Kingsgrove"
+  ],
+  "CreatorName": "Natoncy"
+}
